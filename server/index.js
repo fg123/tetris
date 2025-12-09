@@ -1,3 +1,6 @@
+
+// IA645 Docker lab change by Kellen Walburn
+
 const util = require('./util.js');
 const express = require('express');
 const app = express();
@@ -13,7 +16,7 @@ const port = process.env.PORT || 5000;
 const ID_LEN = 20;
 
 http.listen(port, function() {
-    console.log('listening on port ' + port);
+    console.log('Tetris server for IA645 – Kellen Walburn running on port ' + port);
 });
 
 // Rooms is a dict of room ids to room objects
